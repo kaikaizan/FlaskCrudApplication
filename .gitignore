@@ -1,0 +1,6 @@
+# Ignore the SQLite database
+instance/test.db
+
+# Optional: also ignore Python cache files
+__pycache__/
+*.pyc
